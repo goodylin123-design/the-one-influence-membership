@@ -1,8 +1,28 @@
-node_modules
-dist
-.DS_Store
-*.local
-.vite
-.vercel
+# dependencies
+node_modules/
+
+# build / cache
+.next/
+.turbo/
+.cache/
+dist/
+build/
+coverage/
+out/
+.vite/
+*.tsbuildinfo
+
+# env / secrets
 .env
-.env.*
+.env.local
+.env.*.local
+!.env.example
+
+# deploy / tooling
+.vercel/
+
+# OS / temp
+.DS_Store
+Thumbs.db
+*.local
+*.log
